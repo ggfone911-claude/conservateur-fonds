@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-11-30",
+ "last_updated": "2026-12-02",
  "source": "Boursorama - tableau PERFORMANCES DU FONDS (onglets a la fin de mois et glissantes)",
  "data": {
   "FR0013287315": {
@@ -1372,13 +1372,13 @@
     "a10": 55.73
    },
    "gli": {
-    "ytd": 2.82,
-    "m1": -1.04,
-    "m6": 0.48,
-    "a1": 5.24,
-    "a3": 30.12,
-    "a5": 31.81,
-    "a10": 51.57
+    "ytd": 2.08,
+    "m1": -1.76,
+    "m6": -0.25,
+    "a1": 4.12,
+    "a3": 29.17,
+    "a5": 30.8,
+    "a10": 50.47
    },
    "bid": "MP-642855"
   },

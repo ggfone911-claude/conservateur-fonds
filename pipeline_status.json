@@ -7,21 +7,21 @@
     },
     "etapes_en_echec": [],
     "etapes_sautees": [],
-    "fonds": 60,
-    "last_success": "2026-12-28T15:47:48Z",
-    "perf_last_updated": "2026-12-28",
-    "run_finished": "2026-12-28T15:47:48Z",
-    "run_id": "52329250445",
-    "run_number": "199",
-    "run_started": "2026-12-28T15:45:52Z",
-    "run_url": "https://github.com/ggfone911-claude/conservateur-fonds/actions/runs/52329250445",
+    "fonds": 61,
+    "last_success": "2026-12-29T14:42:30Z",
+    "perf_last_updated": "2026-12-29",
+    "run_finished": "2026-12-29T14:42:30Z",
+    "run_id": "52543523007",
+    "run_number": "200",
+    "run_started": "2026-12-29T14:40:04Z",
+    "run_url": "https://github.com/ggfone911-claude/conservateur-fonds/actions/runs/52543523007",
     "status": "success",
     "temoin_FR0013287315": {
       "a1": 2.14,
       "a5": 11.95,
-      "vl": 650.98
+      "vl": 651.03
     },
-    "vl_plus_recente": "2026-12-27"
+    "vl_plus_recente": "2026-12-28"
   },
   "monthly": {
     "etapes": {
